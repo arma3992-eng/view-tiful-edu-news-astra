@@ -27,7 +27,7 @@
    if(feature&&article){
     feature.removeAttribute('data-article');
     const image=feature.querySelector('img'),label=feature.querySelector('strong');
-    if(image){image.src='assets/'+article[2]+'.jpg';image.alt=article[0]+' 연출 이미지';}
+    if(image){if(article[2]){image.src='assets/'+article[2]+'.jpg';image.alt=article[0]+' 연출 이미지';}else{image.removeAttribute('src');image.alt='';image.hidden=true;}}
     if(label)label.textContent=article[0];
     feature.onclick=()=>{location.href='article.html?id='+encodeURIComponent(article[3]);};
    }
