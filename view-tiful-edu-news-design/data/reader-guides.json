@@ -1147,6 +1147,697 @@
           "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=289249"
         }
       ]
+    },
+    "ai-focus-school-practices-20261128": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "AI 중점학교 1,141곳, 10개 우수사례 공개…수업 시간에서 실제 프로젝트로",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "학생·학부모",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "학교의 정보 과목 개설과 프로젝트 참여 기회를 확인하세요."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "교사",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "공개 우수사례의 수업 설계와 적용 여건을 검토하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 보도자료",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107869&lev=0&m=020402&opType=N&s=moe"
+        },
+        {
+          "name": "뉴스핌 학교급별 규모",
+          "url": "https://www.newspim.com/news/view/20261127000063"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261127061700530"
+        }
+      ]
+    },
+    "high-school-credit-practices-20261126": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "고교학점제 2년 차, 개별 시간표와 온라인학교…교원 3단체는 보완 요구",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "학생·학부모",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "희망 과목의 실제 개설 여부와 공동교육과정 신청 절차를 확인하세요."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "교사·학교 관리자",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "과목 선택권과 운영 부담을 함께 검토하고 학교별 개선 과제를 정리하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부·평가원 보도자료",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107848&lev=0&m=020402&opType=N&page=1&s=moe&searchType=null&statusYN=W"
+        },
+        {
+          "name": "교사노조연맹 공동성명",
+          "url": "https://www.kftu.net/board/index.html?id=news&no=796"
+        },
+        {
+          "name": "보도자료 재게시",
+          "url": "https://ksgc.co.kr/press/156790874"
+        }
+      ]
+    },
+    "csat-paper-retention-20261125": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "수능 시험지 보관 1년에서 5년으로 연장 추진…233개 시험장 폐기 경위 조사",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "수험생·학부모",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "보관기간 개정의 적용 학년도와 이의제기 절차를 후속 공식 발표에서 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 시험지 보관기간 연장 보도자료",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107837&lev=0&m=020402&s=moe"
+        },
+        {
+          "name": "대한민국 정책브리핑 · 시험지 보관 현황",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976496"
+        },
+        {
+          "name": "아주경제 보관 현황 보도",
+          "url": "https://www4.ajunews.com/view/20261125093903357"
+        }
+      ]
+    },
+    "ai-assessment-guidelines-20261126": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "수행평가 AI 일률 금지 아니다…교육부, 기존 활용 기준 재확인",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "학생·학부모",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "자료 조사와 피드백, 결과물 작성 단계별 AI 허용 범위를 과목별 안내에서 확인하세요."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "교사",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "평가 목적에 맞는 허용 범위와 학생의 직접 수행 여부를 확인할 방법을 사전에 안내하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 수행평가 AI 활용 설명자료",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=295&boardSeq=107860&lev=0&m=020401&opType=N&page=1&s=moe&searchType=null&statusYN=W"
+        },
+        {
+          "name": "수행평가 AI 활용 관리 방안",
+          "url": "https://www.togetherschool.go.kr/playGround/policyNotification/detailView?pstId=86722"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261126108600530"
+        }
+      ]
+    },
+    "teacher-child-protection-reform-20261126": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "교원 아동학대 신고 제도 손질…정당한 생활지도 보호와 아동 안전의 균형",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "교사·학교 관리자",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "법 개정과 실제 시행 절차, 교육활동 보호·법률지원 체계를 확인하세요."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "학부모",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "정당한 교육활동 보호와 아동학대 피해 신고 권리가 모두 보장되어야 한다는 점을 구분하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 관계부처 합동 보도자료",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107904&lev=0&m=020402&opType=N&page=1&s=moe&searchType=null&statusYN=W"
+        },
+        {
+          "name": "경향신문",
+          "url": "https://www.khan.co.kr/article/202611262134005/"
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202611261429431647"
+        }
+      ]
+    },
+    "early-childhood-private-education-forum-20261127": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "영유아 조기 사교육, 4개 학회가 발달 영향 점검…놀이와 관계에 주목",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "영유아 보호자",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "아이의 흥미, 휴식, 놀이 및 정서 상태를 함께 살피고 과도한 성취 압박을 피하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 보도자료",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107856&lev=0&m=020402&opType=N&page=1&s=moe&searchType=null&statusYN=W"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261126054700530"
+        },
+        {
+          "name": "보도자료 재게시",
+          "url": "https://ksgc.co.kr/press/156790958"
+        }
+      ]
+    },
+    "national-scholarship-first-2027-spring": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "2027학년도 국가장학금 1차 접수 시작…신청과 서류 마감일 다르다",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "대학생·예비 신입생",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "한국장학재단에서 신청 상태, 제출 항목, 가구원 동의 필요 여부와 지원 요건을 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "한국장학재단 국가장학금 안내",
+          "url": "https://www.kosaf.go.kr/ko/scholar.do?hmNavi=JH%2C02%2C00%2C00&pg=scholarship_submain01"
+        },
+        {
+          "name": "한국장학재단 2027년 1학기 1차 신청 공지",
+          "url": "https://www.kosaf.go.kr/ko/notice.do?mode=view&seqNo=21508"
+        }
+      ]
+    },
+    "high-school-exam-device-rules-20261124": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "고교 기말고사 스마트기기 적발 시 당일 전 과목 0점 추진…교사 부담도 쟁점",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "학생·학부모",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "학교의 기말고사 유의사항과 전자기기 제출 규정, 적용 예외를 확인하세요."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "label": "교사",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "감독 절차와 성적 처리·이의신청 기준을 학교별 규정에 따라 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 보도자료",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107814&lev=0&m=020402&opType=N&page=1&s=moe"
+        },
+        {
+          "name": "정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976387"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261125128900055"
+        }
+      ]
+    },
+    "youth-robotics-challenge-20261121": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "청소년 114명, 로봇으로 응급상황 해결 도전…AI교육은 교실 밖으로 확장될까",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "학생·교사",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "실생활의 문제를 발견하고 여러 기술을 조합해 해결하는 프로젝트에 참여할 기회를 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "과학기술정보통신부 공식 보도자료",
+          "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&mId=307&mPid=208&nttSeqNo=3187986&sCode=user"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261120122400017"
+        },
+        {
+          "name": "대회 안내",
+          "url": "https://fundit.zip/programs/5c5d31d2-6eed-4631-8c02-d60ac01af106"
+        }
+      ]
+    },
+    "teacher-ai-training-20261120": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "MS·구글·AWS와 교사 AI 연수…240명 실습, 교실 수업으로 이어질까",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "교사·교육청 담당자",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "연수의 실제 수업 적용 가능성과 개인정보·저작권 기준, 후속 공유 자료를 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 공식 발표",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107729&lev=0&m=020402"
+        },
+        {
+          "name": "보도자료 재게시",
+          "url": "https://ksgc.co.kr/press/156790063"
+        }
+      ]
+    },
+    "csat-device-incidents-20261120": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "11월 20일 수능 전자기기 집계 111건…재난문자 계기 54건, 기기 사용 5건",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "수험생·학부모",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "공식 발표의 집계 기준과 최종 심의 결과를 구별하고 시험장 반입 규정을 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 공식 발표",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107732&lev=0&m=020402"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261120075451530"
+        },
+        {
+          "name": "연합뉴스 · 교육부 국회 업무보고 후속 집계",
+          "url": "https://www.yna.co.kr/view/AKR20261127043000530"
+        }
+      ]
+    },
+    "uzbek-vocational-korean-20261119": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "한국어 배우는 우즈베키스탄 직업학교 3곳에서 25곳으로…K-마이스터 교육도 해외로",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "직업계고 학생·교사",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "후속 국제협력 사업의 참여 조건과 실제 교육내용, 성과지표를 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 공식 발표",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107703&lev=0&m=020402"
+        },
+        {
+          "name": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261119000103"
+        },
+        {
+          "name": "대구MBC 기존 협력 보도",
+          "url": "https://dgmbc.com/NewsArticle/865781"
+        }
+      ]
+    },
+    "international-student-education-forum-20261125": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "외국인 유학생 유치 넘어 교육의 질·취업·정주로…대교협 정책포럼",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "유학생·대학 관계자",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "비자·취업 관련 변경 사항은 법무부 및 대학의 공식 공고와 시행일을 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "대교협 공식 자료집",
+          "url": "https://www.kcue.or.kr/notice/sub06.php?at=view&idx=659011"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261123082100530"
+        },
+        {
+          "name": "대교협 · 포럼 개최 소식",
+          "url": "https://www.kcue.or.kr/news/sub05/sub01.php?at=view&idx=659019&pagenumber=1"
+        }
+      ]
+    },
+    "nursery-infant-class-flexibility-20261122": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "신도시 어린이집, 영아반만 운영 가능…시간제보육 선택지도 확대",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "영유아 보호자",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "거주 지역 어린이집의 모집 연령, 정원, 시간제보육 지정 여부를 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 시행규칙 개정 보도자료",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107742&lev=0&m=020402&s=moe"
+        },
+        {
+          "name": "국가법령정보센터 · 영유아보육법 시행규칙 별표 8",
+          "url": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=171628729&gubun="
+        },
+        {
+          "name": "국가법령정보센터 · 영유아보육법 시행규칙",
+          "url": "https://www.law.go.kr/법령/영유아보육법시행규칙"
+        }
+      ]
+    },
+    "admissions-false-application-reporting-20261123": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "경쟁률 알아내려 ‘가짜 지원’까지…교육부, 대입 허위 원서접수 신고받는다",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "수험생·학부모",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "개인 신상정보를 온라인에 공개하지 말고 공식 신고창구를 이용하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 대입 허위 원서접수 신고센터",
+          "url": "https://www.moe.go.kr/sub/infoRenewal.do?m=011523&page=011523&s=moe"
+        },
+        {
+          "name": "교육부 대입 허위 원서접수 신고센터 설치 보도자료",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107743&lev=0&m=020402&s=moe"
+        },
+        {
+          "name": "연합뉴스",
+          "url": "https://www.yna.co.kr/amp/view/AKR20261120136000530"
+        }
+      ]
+    },
+    "university-exam-device-response-20261120": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "논술 등 대학별고사 46개 대학 점검…AI 부정행위 긴급 대응반 가동",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "논술·면접 응시자",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "응시 대학 입학처의 최신 수험생 안내문을 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "교육부 공식 발표",
+          "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107745&lev=0&m=020402"
+        },
+        {
+          "name": "공개 교차보도",
+          "url": "https://www.newshim.kr/news/view/1065600021800366"
+        }
+      ]
+    },
+    "seoul-teacher-protection-case-manager-20261113": {
+      "approval_id": "user-approved-20261128",
+      "article_title": "서울 교권침해 대응 1대1 사안전담제 추진 보도…현재 지원 창구는 SEM119",
+      "reader_guide": {
+        "enabled": true,
+        "audiences": [
+          {
+            "label": "교사·학교 관리자",
+            "title": "확인할 사항",
+            "sections": [
+              {
+                "type": "check",
+                "items": [
+                  {
+                    "text": "실제 접수 경로와 전담자 배정 범위, 법률·상담 서비스의 연속성을 확인하세요."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "피앤피뉴스 전담제 도입 보도",
+          "url": "https://www.gosiweek.com/article/1065595925085395"
+        },
+        {
+          "name": "서울교육청 2026 주요업무 교육활동 보호",
+          "url": "https://www.sen.go.kr/resources/www/data/policydata1_9.pdf"
+        },
+        {
+          "name": "성동광진교육지원청 교육활동보호 자료",
+          "url": "https://sdgjedu.sen.go.kr/CMS/admserv/admserv06/admserv0608/admserv060801/1354617_6010.html"
+        },
+        {
+          "name": "뉴스1 · 서울시교육청 추진 계획 보도",
+          "url": "https://www.news1.kr/society/education/6349895"
+        }
+      ]
     }
   }
 }
