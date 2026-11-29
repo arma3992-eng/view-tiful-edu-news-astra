@@ -1,0 +1,30 @@
+/* VTN video supplement. Existing article hero media remains untouched. */
+(() => {
+  const id = new URLSearchParams(location.search).get('id');
+  const story = window.ARCHIVE_ARTICLES?.find(item => item.id === id);
+  const info = story?.vtnVideo;
+  if (!info?.src || document.getElementById('vtn-news-video')) return;
+  const body = document.getElementById('article-body');
+  if (!body) return;
+  const section = document.createElement('section');
+  section.id = 'vtn-news-video';
+  section.setAttribute('aria-labelledby', 'vtn-video-heading');
+  section.style.cssText = 'max-width:820px;margin:30px auto 0;';
+  const heading = document.createElement('h2');
+  heading.id = 'vtn-video-heading';
+  heading.textContent = 'VTN 뉴스 영상';
+  heading.style.cssText = 'font-size:1.25rem;margin:0 0 12px;';
+  const video = document.createElement('video');
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = 'none';
+  video.src = info.src;
+  if (info.poster) video.poster = info.poster;
+  video.setAttribute('aria-label', `${story.title} VTN 뉴스 영상`);
+  video.style.cssText = 'display:block;width:100%;height:auto;aspect-ratio:16/9;background:#111;border-radius:4px;';
+  const caption = document.createElement('p');
+  caption.textContent = `진행: ${info.host} · 약 ${Math.round(info.seconds)}초`;
+  caption.style.cssText = 'font-size:.875rem;margin:8px 0 0;';
+  section.append(heading, video, caption);
+  body.after(section);
+})();

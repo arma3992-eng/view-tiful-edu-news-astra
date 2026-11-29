@@ -17,7 +17,9 @@ const stories=[
     "alt": "AI 중점학교 1,141곳, 10개 우수사례 공개…수업 시간에서 실제 프로젝트로",
     "imageCaption": "View-tiful Edu 데이터 시각화 · 기사에 명시한 발표 시점 기준",
     "readingLabel": "AI·디지털교육 · 2분 읽기",
-    "publishedAt": "2026-11-28T21:07:00+09:00"
+    "publishedAt": "2026-11-28T21:07:00+09:00",
+    "updatedAt": "2026-11-29T09:44:48+09:00",
+    "vtnVideo": {"src": "assets/videos/vtn-01-ai-focus-schools.mp4", "poster": "assets/01_ai_focus_schools.jpg", "host": "티유", "seconds": 60.1339}
   },
   {
     "id": "high-school-credit-practices-20261126",
@@ -34,7 +36,9 @@ const stories=[
     "alt": "고교학점제 2년 차, 개별 시간표와 온라인학교…교원 3단체는 보완 요구",
     "imageCaption": "이해를 돕기 위한 AI 생성 삽화 (실제 현장 사진 아님)",
     "readingLabel": "학교·교육정책 · 2분 읽기",
-    "publishedAt": "2026-11-28T21:07:00+09:00"
+    "publishedAt": "2026-11-28T21:07:00+09:00",
+    "updatedAt": "2026-11-29T09:44:48+09:00",
+    "vtnVideo": {"src": "assets/videos/vtn-02-high-school-credit.mp4", "poster": "assets/02_high_school_credit_system.jpg", "host": "뷰리", "seconds": 58.9061}
   },
   {
     "id": "csat-paper-retention-20261125",
@@ -51,7 +55,9 @@ const stories=[
     "alt": "수능 시험지 보관 1년에서 5년으로 연장 추진…233개 시험장 폐기 경위 조사",
     "imageCaption": "View-tiful Edu 데이터 시각화 · 기사에 명시한 발표 시점 기준",
     "readingLabel": "입시·수능 · 2분 읽기",
-    "publishedAt": "2026-11-28T21:07:00+09:00"
+    "publishedAt": "2026-11-28T21:07:00+09:00",
+    "updatedAt": "2026-11-29T09:44:48+09:00",
+    "vtnVideo": {"src": "assets/videos/vtn-03-csat-paper-retention.mp4", "poster": "assets/03_csat_paper_retention.jpg", "host": "티유", "seconds": 50.4685}
   },
   {
     "id": "ai-assessment-guidelines-20261126",
@@ -68,7 +74,9 @@ const stories=[
     "alt": "수행평가 AI 일률 금지 아니다…교육부, 기존 활용 기준 재확인",
     "imageCaption": "이해를 돕기 위한 AI 생성 삽화 (실제 현장 사진 아님)",
     "readingLabel": "AI·디지털교육 · 2분 읽기",
-    "publishedAt": "2026-11-28T21:07:00+09:00"
+    "publishedAt": "2026-11-28T21:07:00+09:00",
+    "updatedAt": "2026-11-29T09:44:48+09:00",
+    "vtnVideo": {"src": "assets/videos/vtn-04-ai-assessment.mp4", "poster": "assets/04_ai_performance_assessment.jpg", "host": "뷰리·티유", "seconds": 51.2522}
   },
   {
     "id": "teacher-child-protection-reform-20261126",
