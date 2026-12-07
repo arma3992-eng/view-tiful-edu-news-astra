@@ -17,7 +17,9 @@ const stories=[
     "alt": "대학생 AI 공동구독 2027년 3월 추진…167개 대학 참여 희망",
     "imageCaption": "View-tiful Edu 데이터 시각화·편집 그래픽 · AI 생성 삽화 포함(실제 현장 사진 아님) · 기사 발표 시점 기준",
     "readingLabel": "AI·디지털교육 · 2분 읽기",
-    "publishedAt": "2026-12-07T16:40:13+09:00"
+    "publishedAt": "2026-12-07T16:40:13+09:00",
+    "updatedAt": "2026-12-07T19:41:09+09:00",
+    "vtnVideo": {"src": "assets/videos/vtn-05-university-ai-subscription.mp4", "poster": "assets/vte20261207_01_university-ai-subscription.jpg", "host": "티유", "seconds": 54.0473}
   },
   {
     "id": "wee-prevention-20261207",
@@ -85,7 +87,9 @@ const stories=[
     "alt": "초·중·고 생성형 AI 활용 가이드 추진…학생용·교사용 분리",
     "imageCaption": "View-tiful Edu 데이터 시각화·편집 그래픽 · AI 생성 삽화 포함(실제 현장 사진 아님) · 기사 발표 시점 기준",
     "readingLabel": "AI·디지털교육 · 2분 읽기",
-    "publishedAt": "2026-12-07T16:40:13+09:00"
+    "publishedAt": "2026-12-07T16:40:13+09:00",
+    "updatedAt": "2026-12-07T19:41:09+09:00",
+    "vtnVideo": {"src": "assets/videos/vtn-06-school-generative-ai-guide.mp4", "poster": "assets/vte20261207_02_school-generative-ai-guide.jpg", "host": "뷰리·티유", "seconds": 49.1624}
   },
   {
     "id": "special-education-ai-20261207",
@@ -119,7 +123,9 @@ const stories=[
     "alt": "2027 교육부 예산 119조 2,288억 원 확정…학교와 대학에 달라지는 지원",
     "imageCaption": "View-tiful Edu 데이터 시각화·편집 그래픽 · AI 생성 삽화 포함(실제 현장 사진 아님) · 기사 발표 시점 기준",
     "readingLabel": "학교·교육정책 · 2분 읽기",
-    "publishedAt": "2026-12-07T16:40:13+09:00"
+    "publishedAt": "2026-12-07T16:40:13+09:00",
+    "updatedAt": "2026-12-07T19:41:09+09:00",
+    "vtnVideo": {"src": "assets/videos/vtn-07-education-budget-2027.mp4", "poster": "assets/vte20261207_03_education-budget-2027.jpg", "host": "티유", "seconds": 48.3527}
   },
   {
     "id": "rural-school-study-20261207",
@@ -136,7 +142,9 @@ const stories=[
     "alt": "농어촌유학 학생 408명에서 1,128명으로…작은 학교와 지역의 상생 과제",
     "imageCaption": "View-tiful Edu 데이터 시각화·편집 그래픽 · AI 생성 삽화 포함(실제 현장 사진 아님) · 기사 발표 시점 기준",
     "readingLabel": "학교·교육정책 · 2분 읽기",
-    "publishedAt": "2026-12-07T16:40:13+09:00"
+    "publishedAt": "2026-12-07T16:40:13+09:00",
+    "updatedAt": "2026-12-07T19:41:09+09:00",
+    "vtnVideo": {"src": "assets/videos/vtn-08-rural-school-study.mp4", "poster": "assets/vte20261207_04_rural-school-study.jpg", "host": "뷰리", "seconds": 52.5061}
   },
   {
     "id": "international-ai-talent-forum-20261207",
@@ -289,7 +297,9 @@ const stories=[
     "alt": "디지털새싹 5년 누적 110만 명…AI 교육 기회 확대, 학습 효과는 어떻게 확인할까",
     "imageCaption": "View-tiful Edu 데이터 시각화·편집 그래픽 · AI 생성 삽화 포함(실제 현장 사진 아님) · 기사 발표 시점 기준",
     "readingLabel": "AI·디지털교육 · 2분 읽기",
-    "publishedAt": "2026-12-07T16:40:13+09:00"
+    "publishedAt": "2026-12-07T16:40:13+09:00",
+    "updatedAt": "2026-12-07T19:41:09+09:00",
+    "vtnVideo": {"src": "assets/videos/vtn-09-digital-saessak-five-years.mp4", "poster": "assets/vte20261207_05_digital-saessak-five-years.jpg", "host": "티유", "seconds": 50.5992}
   },
   {
     "id": "my-chip-university-20261207",
@@ -340,7 +350,9 @@ const stories=[
     "alt": "대구 AI 평가 플랫폼 DEPTH 개발 완료…2027년 학교 단위 시범 운영 추진",
     "imageCaption": "View-tiful Edu 데이터 시각화·편집 그래픽 · AI 생성 삽화 포함(실제 현장 사진 아님) · 기사 발표 시점 기준",
     "readingLabel": "AI·디지털교육 · 2분 읽기",
-    "publishedAt": "2026-12-07T16:40:13+09:00"
+    "publishedAt": "2026-12-07T16:40:13+09:00",
+    "updatedAt": "2026-12-07T19:41:09+09:00",
+    "vtnVideo": {"src": "assets/videos/vtn-10-daegu-depth-ai-assessment.mp4", "poster": "assets/vte20261207_06_daegu-depth-ai-assessment.jpg", "host": "뷰리·티유", "seconds": 56.6073}
   }
 ];
 const contents={
